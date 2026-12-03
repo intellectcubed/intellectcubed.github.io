@@ -46,4 +46,3 @@ markdown_extensions:
 nav:
   - resume: GeorgeNowakowski.md
   - projects: projects.md
-  - contact: contact.md

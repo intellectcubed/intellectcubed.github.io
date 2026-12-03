@@ -15,7 +15,7 @@ The bot replaces the manual read-and-transcribe step:
 3. Check the calendar, then apply the change through a calendar service.
 4. Confirm in the chat, or ask a clarifying question when unsure.
 
-The administrator can always override or undo. See [docs/ideation/Scoping.md](docs/ideation/Scoping.md) for the full design, risks, and 3-week plan.
+The administrator can always override or undo. See the [scoping document](https://github.com/intellectcubed/CollaborativeAIChatbot/blob/main/docs/ideation/Scoping.md) for the full design, risks, and 3-week plan.
 
 ## Privacy
 
