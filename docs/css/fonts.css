@@ -1,0 +1,60 @@
+/* Fonts: Newsreader (body), Fraunces (headings), IBM Plex Mono (nav, code, labels).
+   All from Google Fonts. The @import must stay the first rule in this file. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap');
+
+:root {
+  --bs-body-font-family: "Newsreader", Georgia, serif;
+  --bs-font-monospace: "IBM Plex Mono", SFMono-Regular, Menlo, monospace;
+}
+
+/* Body text */
+body {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.075rem;
+  line-height: 1.7;
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* litera hard-codes Georgia on <p>; let paragraphs inherit the page font instead */
+p { font-family: inherit; }
+
+/* Headings */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+}
+h1 { font-weight: 600; }
+
+/* Top navigation bar */
+.navbar-brand,
+.navbar .nav-link,
+.navbar .dropdown-item {
+  font-family: "IBM Plex Mono", monospace;
+}
+.navbar .nav-link,
+.navbar .dropdown-item {
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+/* Table-of-contents sidebar */
+.bs-sidebar .nav-link {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.82rem;
+}
+
+/* Code, table headers, buttons and footer */
+code, kbd, pre,
+.table thead th,
+table thead th,
+.btn,
+footer {
+  font-family: "IBM Plex Mono", monospace;
+}
+code { font-size: 0.86em; }
+table thead th { font-size: 0.85rem; }

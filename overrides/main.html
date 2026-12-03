@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{#- Replace the theme footer to drop the "Documentation built with MkDocs" line. -#}
+{#- Remove the Search and Previous/Next links from the top nav bar. -#}
+{%- block search_button %}{%- endblock %}
+{%- block next_prev %}{%- endblock %}
+
+{#- Pages with "hide_toc: true" in their front matter get no sidebar and use the full width. -#}
+{%- block content %}
+  {%- if page and page.meta and page.meta.hide_toc %}
+    <div class="col-md-12" role="main">{% include "content.html" %}</div>
+  {%- else %}
+    {{ super() }}
+  {%- endif %}
+{%- endblock %}
+
+{%- block footer %}
+  {%- if config.copyright %}
+    <hr>
+    <p>{{ config.copyright }}</p>
+  {%- endif %}
+{%- endblock %}

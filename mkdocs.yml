@@ -1,10 +1,10 @@
-site_name: Projects
+site_name: george nowakowski
 site_url: https://intellectcubed.github.io/
-repo_url: https://github.com/intellectcubed
 repo_name: intellectcubed
 
 theme:
-  name: material
+  name: litera
+  custom_dir: overrides
   features:
     - navigation.tabs
     - navigation.sections
@@ -27,6 +27,10 @@ theme:
         icon: material/brightness-4
         name: Switch to light mode
 
+extra_css:
+  - css/fonts.css
+  - css/projects.css
+
 markdown_extensions:
   - admonition
   - attr_list
@@ -40,11 +44,6 @@ markdown_extensions:
       permalink: true
 
 nav:
-  - Home: index.md
-  - MRS Tampermonkey:
-      - mrs-tampermonkey/index.md
-      - Setup: mrs-tampermonkey/setup.md
-      - PCR Toolbar: mrs-tampermonkey/user-guide.md
-      - Incident Drawer: mrs-tampermonkey/drawer-guide.md
-      - Populating Data: mrs-tampermonkey/populating-data.md
-      - Troubleshooting: mrs-tampermonkey/troubleshooting.md
+  - resume: GeorgeNowakowski.md
+  - projects: projects.md
+  - contact: contact.md

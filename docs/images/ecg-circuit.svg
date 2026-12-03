@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 110" fill="none" role="img" aria-label="A heartbeat line that turns into circuit-board traces">
+  <defs>
+    <!-- userSpaceOnUse so the fade also works on perfectly horizontal lines -->
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="680" y2="0">
+      <stop offset="0"    stop-color="#4582ec" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#4582ec" stop-opacity="0.85"/>
+      <stop offset="0.55" stop-color="#4582ec" stop-opacity="0.7"/>
+      <stop offset="1"    stop-color="#4582ec" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <g stroke="url(#fade)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Heartbeat (P wave, QRS spike, T wave) flowing into the main trace -->
+    <path d="M0 60 H40 Q55 48 70 60 H92 L97 66 L104 16 L111 82 L117 60 H142 Q162 44 182 60
+             H300 L320 40 H470 L490 60 H600"/>
+
+    <!-- Branch traces with 45-degree bends -->
+    <path d="M250 60 L270 80 H380 L395 95 H470"/>
+    <path d="M345 40 L360 25 H440"/>
+    <path d="M410 80 H440 L455 65 H510"/>
+    <path d="M540 60 L555 75 H630"/>
+    <path d="M500 60 L515 45 H575"/>
+  </g>
+
+  <!-- Solder pads at the trace ends -->
+  <g fill="#4582ec">
+    <circle cx="600" cy="60" r="3.2" fill-opacity="0.45"/>
+    <circle cx="470" cy="95" r="3"   fill-opacity="0.55"/>
+    <circle cx="440" cy="25" r="3"   fill-opacity="0.6"/>
+    <circle cx="510" cy="65" r="3"   fill-opacity="0.5"/>
+    <circle cx="630" cy="75" r="3"   fill-opacity="0.35"/>
+    <circle cx="575" cy="45" r="3"   fill-opacity="0.4"/>
+  </g>
+
+  <!-- Vias: small hollow rings along the traces -->
+  <g stroke="#4582ec" stroke-width="1.2">
+    <circle cx="320" cy="40" r="2.6" stroke-opacity="0.55" fill="#fff"/>
+    <circle cx="380" cy="80" r="2.6" stroke-opacity="0.5"  fill="#fff"/>
+    <circle cx="490" cy="60" r="2.6" stroke-opacity="0.45" fill="#fff"/>
+  </g>
+
+  <!-- A few faint grid dots, like a circuit board, on the right -->
+  <g fill="#4582ec" fill-opacity="0.18">
+    <circle cx="560" cy="20" r="1.2"/><circle cx="580" cy="20" r="1.2"/><circle cx="600" cy="20" r="1.2"/>
+    <circle cx="620" cy="20" r="1.2"/><circle cx="640" cy="20" r="1.2"/><circle cx="660" cy="20" r="1.2"/>
+    <circle cx="600" cy="95" r="1.2"/><circle cx="620" cy="95" r="1.2"/><circle cx="640" cy="95" r="1.2"/>
+    <circle cx="660" cy="95" r="1.2"/><circle cx="660" cy="40" r="1.2"/><circle cx="660" cy="60" r="1.2"/>
+  </g>
+</svg>
